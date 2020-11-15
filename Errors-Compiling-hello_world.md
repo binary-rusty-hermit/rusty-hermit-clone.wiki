@@ -1,4 +1,6 @@
-Getting errors building hello_world program
+Building errors with `hello_world` program.
+
+This seems to have broken since `hermit-sys` version `0.1.17`. Using a local version of the repo which is at `0.1.16` fixes the issue.
 
 `$ cargo build -Z build-std=std,core,alloc,panic_abort --target x86_64-unknown-hermit`
 
