@@ -1,0 +1,1 @@
+This clone version of rusty-hermit exists without submodules and without being a fork of the original repo. This may be more useful and/or easier to work with for the binary compatibility project.
